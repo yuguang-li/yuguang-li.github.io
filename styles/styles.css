@@ -25,6 +25,54 @@ h3 {
     font-weight: 700;
 }
 
+#current-research {
+    --research-border: rgba(0, 0, 0, 0.12);
+    line-height: 1.6;
+}
+
+.dark-theme #current-research {
+    --research-border: rgba(255, 255, 255, 0.2);
+}
+
+.research-entry + .research-entry {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--research-border);
+}
+
+.research-entry p {
+    margin-bottom: 0.5rem;
+}
+
+.research-subtitle,
+.research-meta {
+    font-size: 0.9rem;
+    color: #595959;
+}
+
+.dark-theme .research-subtitle,
+.dark-theme .research-meta {
+    color: #ccc;
+}
+
+.research-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+}
+
+.research-meta a {
+    color: inherit;
+    text-decoration: underline dotted;
+    text-underline-offset: 0.25em;
+}
+
+.research-meta a:hover,
+.research-meta a:focus-visible {
+    text-decoration-style: solid;
+}
+
 
 /* Hyperlink, hightlight, and text styles */
 a {
