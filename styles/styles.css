@@ -63,9 +63,19 @@ h3 {
 }
 
 .research-meta a {
-    color: inherit;
     text-decoration: underline dotted;
     text-underline-offset: 0.25em;
+}
+
+.platform-link,
+.platform-link:hover {
+    color: #52616b;
+    text-decoration: none;
+}
+
+.dark-theme .platform-link,
+.dark-theme .platform-link:hover {
+    color: #b4c0c8;
 }
 
 .research-meta a:hover,
@@ -76,13 +86,17 @@ h3 {
 
 /* Hyperlink, hightlight, and text styles */
 a {
-    color: #bd5d38;
+    color: #1759b0;
     text-decoration: none;
     background-color: transparent;
 }
 a:hover {
-    color: #824027;
+    color: #1759b0;
     text-decoration: underline;
+}
+.dark-theme a,
+.dark-theme a:hover {
+    color: #8abaff;
 }
 hightlight {
     color: #bd5d38;
@@ -514,7 +528,6 @@ code {
     font-weight: bold;
 }
 .card-website-link {
-    color: #888; 
     font-size: 19px;
     font-weight: bold;
 }
@@ -1149,16 +1162,6 @@ canvas {
 /* More/Less button for widgets */
 .collapse.in { 
     display: inline !important; 
-}
-
-/* Change the color of all links to blue */
-a {
-    color: blue;
-}
-
-/* Optionally, you can add a hover effect */
-a:hover {
-    color: darkblue;
 }
 
 .section-heading {
