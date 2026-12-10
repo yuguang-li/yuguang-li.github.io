@@ -113,18 +113,6 @@
                         <h2 class="section-heading" id="current-research-heading">Current Research</h2>
 
                         <article class="research-entry">
-                            <h3>Adaptive Spatial Memory for Long-Horizon 3D Reconstruction</h3>
-                            <!-- <p class="research-subtitle">Long-Horizon Spatial Memory</p> -->
-                     
-<div class="research-meta">
-                                <span>Ongoing submission, co-senior author</span>
-                                <a href="https://xiuyuan114514.github.io/TAP3R/?utm_source=chatgpt.com" target="_blank" rel="noopener">Project Page <span aria-hidden="true">↗</span></a>
-                            </div>                     
-                            <p>Maintaining accurate 3D reconstruction and camera localization over long temporal horizons through test-time adaptation of fixed-size recurrent spatial memory.</p>
-                    
-                        </article>
-
-                        <article class="research-entry">
                             <h3>Long-Horizon Streaming Vision-Language Models</h3>
                             <!-- <p class="research-subtitle">Persistent Multimodal Spatial Representations</p> -->
                              <div class="research-meta">Ongoing research</div>
@@ -158,6 +146,27 @@
                         </div> -->
                         <p></p>
                         <div id="projects" class="isotope">
+                            <div class="project" data-filter="slam">
+                                <div class="row mb-4 project-item" id="project-tap3r">
+                                    <div class="col-sm-4">
+                                        <video width="300" height="225" class="tap3r-thumbnail rounded-lg" autoplay muted loop playsinline aria-label="TAP3R demonstration">
+                                            <source src="assets/tap3r.mp4" type="video/mp4" />
+                                            <a href="assets/tap3r.mp4">Watch the TAP3R demonstration</a>
+                                        </video>
+                                    </div>
+                                    <div class="col-sm-8 project">
+                                        <b>TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction</b>
+                                        <br />
+                                        <i><a href="https://arxiv.org/abs/2612.12180" target="_blank" rel="noopener">arXiv 2026</a> · In submission</i>
+                                        <div class="paper-authors">Yichuan Deng, Mohan Cao, Xiuyuan Wu, Wenqi Wang, Huayu Wang, <strong>Yuguang Li</strong><sup>†</sup>, Zixuan Liu<sup>†</sup>, Linda Shapiro<sup>†</sup>.</div>
+                                        <small>† Co-advisors</small>
+                                        <br />
+                                        <a href="https://arxiv.org/pdf/2612.12180" target="_blank" rel="noopener">[Paper]</a>
+                                        <a href="https://sgethan.github.io/research/tap3r/" target="_blank" rel="noopener">[Project]</a>
+                                        <p class="mt-2 mb-0">We address long-horizon accuracy degradation in recurrent geometric foundation models with fixed-size memory. We discover that the preferred memory update rate decreases as the observation horizon grows, and propose <strong>training-free, horizon-aware memory adaptation with separate recurrent states for persistent mapping and local camera tracking</strong>. TAP3R substantially improves streaming 3D reconstruction and camera localization accuracy over thousands of frames without growing memory with sequence length.</p>
+                                    </div>
+                                </div>
+                            </div>
                                 <div class="project" data-filter="slam">
                      <div class="row mb-4 project-item" id="project-mvffn">
                         <div class="col-sm-4">
@@ -169,31 +178,12 @@
                             <br />
                             <i><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/153655" target="_blank" rel="noopener">NeurIPS 2026</a></i> 
                             
-                            <br />
-                            Yuguang Li, Yichuan Deng, Zixuan Liu, Ivaylo Boyadzhiev, Simon Zou, Linda Shapiro, Alex Colburn.
-                            <br />
+                            <div class="paper-authors"><strong>Yuguang Li</strong>, Yichuan Deng, Zixuan Liu, Ivaylo Boyadzhiev, Simon Zou, Linda Shapiro, Alex Colburn.</div>
                             <!-- <a href="https://badgr-diffusion.github.io/" target="_blank" rel="noopener">[Project]</a>   -->
                             <a href="https://arxiv.org/pdf/2610.14315v1" target="_blank" rel="noopener">[Arxiv]</a> 
                              | <a href="git" target="_blank" rel="noopener">[Code]</a>  
                              <!-- | <a href="xx" target="_blank" rel="noopener">[POSTER]</a>  -->
-                            <br />
-                            <u><b><i>Abstract</i></b>:</u> 
-                            Automatically reconstructing accurate camera poses and floor-plan layouts from sparse, unposed, wide-baseline RGB panoramas 
-                            remains a difficult and unsolved problem. Direct prediction of multi-room floor plans is much harder to learn in our sparse 
-                            panorama setting, with ambiguous room partitions, incomplete observations, and noisy cross-view supervision. We address 
-                            this with Multi-view Ordered Wall Instance Segmentation (MOIS), a new formulation that replaces direct 
-                            global wall-sequence prediction with local cross-view wall instances and within-room wall connectivity. 
-                            <span class="collapse" id="mvffn">
-                                Under this formulation, 
-                            we introduce MvFFN, a feed-forward multi-view transformer that jointly predicts coarse camera poses, dense global geometry, 
-                            and wall-instance-level semantic outputs with globally consistent identities and local connectivity. A downstream 
-                            Layout Chaining (LC) pipeline assembles these predictions into globally consistent multi-room floor layouts, significantly 
-                            outperforming prior methods on wall- and junction-level accuracy. The resulting wall instances also enable downstream layout 
-                            bundle adjustment, reducing mean wall distance from 14.1 cm to 12.3 cm on scenes that benefit from optimization, with 
-                            improved layout accuracy in 68\% of scenes. Finally, we introduce ZInD-CrossView and Structure3D-CrossView, two re-annotated 
-                            datasets with globally unique wall instances and cross-view segmentation labels for this task.
-                            </span> 
-                            <span> <a href="#mvffn" data-toggle="collapse" onclick="toggleText(this)" id="link-mvffn">... See More</a></span>
+                            <p class="mt-2 mb-0">We introduce the first feed-forward method to reconstruct multi-room floor plans with complete and partial room shapes from sparse, unposed, wide-baseline panoramas in a single network pass. Our key insight is to make <strong>global graph prediction with unknown size and topology learnable by reformulating it as local prediction of geometric primitives, cross-view identities, and connectivity</strong> through Multi-view Ordered Wall Instance Segmentation (MOIS). The formulation is not specific to panoramas. Our 300M-parameter multi-view geometric transformer, trained with curriculum learning, substantially outperforms modular approaches in reconstruction accuracy.</p>
                         </div>                       
                     </div>
                                     <div class="row mb-4 project-item" id="project-badgr">
@@ -204,34 +194,15 @@
                             
                             <b>BADGR: Bundle Adjustment Diffusion Conditioned by GRadients for Wide-Baseline Floor Plan Reconstruction</b>
                             <br />
-                            <i><a href="xx" target="_blank" rel="noopener">Conference on Computer Vision and Pattern Recognition (CVPR) 2025</a>  </i>
+                            <i><a href="xx" target="_blank" rel="noopener">CVPR 2025</a>  </i>
                             <i><b>Highlight (top 13%)</b></i> 
                             
-                            <br />
-                            Yuguang Li, Ivaylo Boyadzhiev, Zixuan Liu, Linda Shapiro, Alex Colburn.
-                            <br />
+                            <div class="paper-authors"><strong>Yuguang Li</strong>, Ivaylo Boyadzhiev, Zixuan Liu, Linda Shapiro, Alex Colburn.</div>
                             <a href="https://badgr-diffusion.github.io/" target="_blank" rel="noopener">[Project]</a>  
                             <a href="https://arxiv.org/abs/2503.19340" target="_blank" rel="noopener">[Paper]</a> 
                              | <a href="git" target="_blank" rel="noopener">[Code]</a>  
                              <!-- | <a href="xx" target="_blank" rel="noopener">[POSTER]</a>  -->
-                            <br />
-                            <u><b><i>Abstract</i></b>:</u> 
-                            Reconstructing precise camera poses and floor plan layouts from a set of wide-baseline RGB panoramas is a difficult and unsolved problem. We present BADGR, 
-                            a novel diffusion model which performs both reconstruction and bundle adjustment (BA) optimization tasks, 
-                            to refine camera poses and layouts from a given coarse state using 1D floor boundary information from dozens of images of
-                            varying input densities. 
-                            <span class="collapse" id="badgr">
-                                Unlike a guided diffusion model, BADGR is conditioned on dense per-feature outputs
-                            from a single-step Levenberg Marquardt (LM) optimizer and is trained to predict camera and wall positions while
-                            minimizing reprojection errors for view-consistency. The objective of layout generation from denoising diffusion process complements BA optimization by providing additional
-                            learned layout-structural constraints on top of the co-visible features across images. These constraints help BADGR to
-                            make plausible guesses on spatial relations which help constrain pose graph, such as wall adjacency, collinearity, and
-                            learn to mitigate errors from dense boundary observations with global contexts. BADGR trains exclusively on 2D floor
-                            plans, simplifying data acquisition, enabling robust augmentation, and supporting variety of input densities. Our
-                            experiments and analysis validate our method, which significantly outperforms the state-of-the-art pose and floor plan
-                            layouts reconstruction with different input densities.
-                            </span> 
-                            <span> <a href="#badgr" data-toggle="collapse" onclick="toggleText(this)" id="link-badgr">... See More</a></span>
+                            <p class="mt-2 mb-0">We reformulate <strong>bundle adjustment as a learned diffusion process</strong>, using a single transformer to jointly refine camera poses and scene geometry through iterative denoising. By conditioning a DDPM on dense Levenberg–Marquardt updates and training with a reprojection loss, we integrate classical nonlinear optimization with learned structural priors directly into the denoising process. Applied to structured reconstruction from sparse, wide-baseline panoramas, BADGR achieves higher geometric accuracy than conventional bundle adjustment and guided diffusion, converging in one-fifth the iterations of bundle adjustment alone.</p>
                         </div>                       
                     </div>
 
@@ -245,36 +216,13 @@
                             
                             <b>CoVisPose: Co-Visibility Pose Transformer for Wide-Baseline Relative Pose Estimation in 360 Indoor Panoramas</b>
                             <br />
-                            <i><a href="xx" target="_blank" rel="noopener">European Conference on Computer Vision ECCV 2022</a></i> 
+                            <i><a href="xx" target="_blank" rel="noopener">ECCV 2022</a></i> 
                             
-                            <br />
-                            Will Hutchcroft, Yuguang Li, Ivaylo Boyadzhiev, Zhiqiang Wan, Haiyan Wang, Sing Bing Kang.
-                            <br />
-                            <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136920610.pdf" target="_blank" rel="noopener">[Main Paper]</a> 
+                            <div class="paper-authors">Will Hutchcroft, <strong>Yuguang Li</strong>, Ivaylo Boyadzhiev, Zhiqiang Wan, Haiyan Wang, Sing Bing Kang.</div>
+                            <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136920610.pdf" target="_blank" rel="noopener">[Paper]</a> 
                             <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136920610-supp.pdf" target="_blank" rel="noopener">[Supplementary]</a> 
                              | <a href="git" target="_blank" rel="noopener">[Code]</a> 
-                            <br />
-                            <u><b><i>Abstract</i></b>:</u> 
-                            We present CoVisPose,an end-to-end supervised learning method for relative camera pose estimation in wide baseline 360 indoor
-                            panoramas. To address the challenges of occlusion, perspective changes, and textureless or repetitive regions, we generate rich representations
-                            for direct pose regression by jointly learning dense bidirectional visual overlap, correspondence, and layout geometry. 
-                            <span class="collapse" id="covispose">
-                                We estimate three image column-wise quantities: co-visibility (the probability that a given column’s
-                            image content is seen in the other panorama), angular correspondence
-                            (angular matching of columns across panoramas), and floor layout (the
-                            vertical floor-wall boundary angle). We learn these dense outputs by
-                            applying a transformer over the image-column feature sequences, which
-                            cover the full 360 field-of-view (FoV) from both panoramas.The result an
-                            rich representation supports learning robust relative poses with an efficient
-                            1D convolutional decoder. In addition to learned direct pose regression
-                            with scale,our network also supports pose estimation through a RANSAC-
-                            based rigid registration of the predicted corresponding layout boundary
-                            points. Our method is robust to extremely wide baselines with very low
-                            visual overlap, as well as significant occlusions. We improve upon the
-                            SOTA by a large margin, as demonstrated on a large-scale dataset of
-                            real homes, ZInD.
-                            </span> 
-                            <span> <a href="#covispose" data-toggle="collapse" onclick="toggleText(this)" id="link-covispose">... See More</a></span>
+                            <p class="mt-2 mb-0">We reformulate extreme wide-baseline relative pose estimation as <strong>feed-forward dense geometric prediction</strong>. From two unposed panoramas, a single transformer jointly learns bidirectional correspondences, co-visibility, and scene geometry, enabling metric camera pose estimation through either direct regression or registration of predicted 3D points. This formulation makes accurate pose estimation possible even under extremely low visual overlap, where conventional SfM often fails.</p>
                         </div>                       
                     </div>
 
@@ -289,9 +237,7 @@
                             <b>SALVe: Semantic Alignment Verification for Floorplan Reconstruction from Sparse Panoramas</b>
                             <br />
                             <i><a href="xx" target="_blank" rel="noopener">European Conference on Computer Vision ECCV 2022</a></i> 
-                            <br />
-                            John Lambert, Yuguang Li, Ivaylo Boyadzhiev, Lambert Wixson, Manjunath Narayana, Will Hutchcroft, James Hays, Frank Dellaert, Sing Bing Kang.
-                            <br />
+                            <div class="paper-authors">John Lambert, <strong>Yuguang Li</strong>, Ivaylo Boyadzhiev, Lambert Wixson, Manjunath Narayana, Will Hutchcroft, James Hays, Frank Dellaert, Sing Bing Kang.</div>
                             <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136910632.pdf" target="_blank" rel="noopener">[Main Paper]</a> 
                             <a href="https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136910632-supp.pdf" target="_blank" rel="noopener">[Supplementary]</a> 
                             |<a href="https://github.com/zillow/salve" target="_blank" rel="noopener">[Code]</a> 
@@ -327,9 +273,7 @@
                             <b>PSMNet: Position-aware Stereo Merging Network for Room Layout Estimation</b>
                             <br />
                             <i><a href="xx" target="_blank" rel="noopener">Conference on Computer Vision and Pattern Recognition (CVPR) 2022</a></i> 
-                            <br />
-                            Haiyan Wang, Yuguang Li, Will Hutchcroft, Zhiqiang Wan, Ivaylo Boyadzhiev, Yingli Tian, Sing Bing Kang.
-                            <br />
+                            <div class="paper-authors">Haiyan Wang, <strong>Yuguang Li</strong>, Will Hutchcroft, Zhiqiang Wan, Ivaylo Boyadzhiev, Yingli Tian, Sing Bing Kang.</div>
                              <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Wang_PSMNet_Position-Aware_Stereo_Merging_Network_for_Room_Layout_Estimation_CVPR_2022_paper.pdf" target="_blank" rel="noopener">[Paper]</a> 
                              <a href="https://github.com/zillow/psmnet-layout" target="_blank" rel="noopener">[Code]</a> 
                             <br />
@@ -359,9 +303,7 @@
                             <b>Zillow Indoor Dataset: Annotated Floor Plans With 360 Panoramas and 3D Room Layouts</b>
                             <br />
                             <i><a href="xx" target="_blank" rel="noopener">Conference on Computer Vision and Pattern Recognition (CVPR) 2021</a></i> 
-                            <br />
-                            Steve Cruz, Will Hutchcroft, Yuguang Li, Naji Khosravan, Ivaylo Boyadzhiev, Sing Bing Kang.
-                            <br />
+                            <div class="paper-authors">Steve Cruz, Will Hutchcroft, <strong>Yuguang Li</strong>, Naji Khosravan, Ivaylo Boyadzhiev, Sing Bing Kang.</div>
                              <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Cruz_Zillow_Indoor_Dataset_Annotated_Floor_Plans_With_360deg_Panoramas_and_CVPR_2021_paper.pdf" target="_blank" rel="noopener">[Main Paper]</a> 
                              <a href="https://openaccess.thecvf.com/content/CVPR2021/supplemental/Cruz_Zillow_Indoor_Dataset_CVPR_2021_supplemental.pdf" target="_blank" rel="noopener">[Supplementary]</a> 
                              <a href="https://github.com/zillow/zind" target="_blank" rel="noopener">[Code]</a> 
@@ -395,9 +337,7 @@
                             <b>Simulated impact of sensor field of view and distance on field measurements of bidirectional reflectance factors for row crops.</b>
                             <br />
                             <i><a href="https://www.sciencedirect.com/journal/remote-sensing-of-environment" target="_blank" rel="noopener">Remote Sensing of Environment (2015)</a></i> 
-                            <br />
-                            Feng Zhao, Yuguang Li, Xu Dai, Wout Verhoef, Yiqing Guo, Hong Shang, Xingfa Gu, Yanbo Huang, Tao Yu, Jianxi Huang. 
-                            <br />
+                            <div class="paper-authors">Feng Zhao, <strong>Yuguang Li</strong>, Xu Dai, Wout Verhoef, Yiqing Guo, Hong Shang, Xingfa Gu, Yanbo Huang, Tao Yu, Jianxi Huang.</div>
                              <a href="https://www.sciencedirect.com/science/article/pii/S003442571400354X" target="_blank" rel="noopener">[Paper]</a> 
                             <br />
                             <u><b><i>Abstract</i></b>:</u> 
@@ -433,9 +373,7 @@
                             <b>A linearly approximated iterative Gaussian decomposition method for waveform LiDAR processing</b>
                             <br />
                             <i><a href="xx" target="_blank" rel="noopener">ISPRS Journal of Photogrammetry and Remote Sensing (2017)</a></i> 
-                            <br />
-                            Yuguang Li, Giorgos Mountrakis.
-                            <br />
+                            <div class="paper-authors"><strong>Yuguang Li</strong>, Giorgos Mountrakis.</div>
                              <a href="https://www.sciencedirect.com/science/article/abs/pii/S092427161730059X" target="_blank" rel="noopener">[Paper]</a> 
                             <br />
                             <u><b><i>Abstract</i></b>:</u> 
