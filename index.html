@@ -94,7 +94,7 @@
                     </h2>
                     <p></p>
 
-                    I am a Principal Scientist at Zillow Group and an Affiliate Assistant Professor at the University of Washington. I received my PhD at the <a href="https://grail.cs.washington.edu/" target="_blank" rel="noopener">GRAIL Lab</a> in the UW Allen School, advised by Prof. Linda Shapiro, with research collaborations across academia and industry, including Alex Colburn, Sing Bing Kang, and Ranjay Krishna.
+                    I am a Principal Scientist at Zillow Group and an Affiliate Assistant Professor at the University of Washington. I conducted my PhD research at the <a href="https://grail.cs.washington.edu/" target="_blank" rel="noopener">GRAIL Lab</a> in the UW Allen School, advised by Prof. Linda Shapiro, with research collaborations across academia and industry, including Alex Colburn, Sing Bing Kang, and Ranjay Krishna.
 
                     <p></p>
 
@@ -116,7 +116,7 @@
                             <h3>Long-Horizon Streaming Vision-Language Models</h3>
                             <!-- <p class="research-subtitle">Persistent Multimodal Spatial Representations</p> -->
                              <div class="research-meta">Ongoing research</div>
-                            <p>Developing recurrent multimodal foundation models with distinct fixed-size global states for persistent geometric and semantic reasoning from streaming visual observations. Achieving spatial reasoning and visual question answering accuracy comparable to models with linearly growing memory on long-horizon scenes.</p>
+                            <p>Developing recurrent multimodal foundation models with distinct fixed-size global states for persistent geometric and semantic reasoning from streaming visual observations. These models achieve spatial reasoning and visual question answering accuracy comparable to that of models with linearly growing memory on long-horizon scenes.</p>
                         </article>
                     </div>
                 </section>
@@ -126,7 +126,7 @@
                         <h2 class="section-heading" id="industrial-research-heading">Industrial R&amp;D</h2>
 
                         <!-- <h3>3D Reconstruction, Generative Scene Modeling, and Novel-View Synthesis</h3> -->
-                        <p class="mb-0">At Zillow, I develop learning-based approaches to reconstructing, completing, and rendering immersive 3D environments from mobile RGB-D observations. My current work includes point-cloud-centric scene representations for virtual touring, integrating multi-view geometry, camera localization, mesh reconstruction, real-time image-based rendering, and learned novel-view synthesis. I also develop geometry-conditioned generative models for 3D scene completion, leveraging diffusion-based image inpainting and multi-view geometric consistency to recover missing surface geometry. Another direction is autoregressive structured indoor reconstruction, formulating the recovery of scene geometry and topology from incomplete point clouds as sequential prediction of geometric primitives and their structural relationships. These projects are part of ongoing product R&D at Zillow, and further technical details are not yet public.</p>
+                        <p class="mb-0">At Zillow, I develop learning-based approaches to reconstructing, completing, and rendering immersive 3D environments from mobile RGB-D observations. My current work includes point-cloud-centric scene representations for virtual touring, integrating multi-view geometry, camera localization, mesh reconstruction, real-time image-based rendering, and learned novel-view synthesis. I also develop geometry-conditioned generative models for 3D scene completion, leveraging diffusion-based image inpainting and multi-view geometric consistency to recover missing surface geometry. Another direction is autoregressive structured indoor reconstruction, formulating the recovery of scene geometry and topology from incomplete point clouds as the sequential prediction of geometric primitives and their structural relationships. These projects are part of ongoing product R&D at Zillow, and further technical details are not yet public.</p>
                     </div>
                 </section>
 
@@ -158,8 +158,8 @@
                                         <b>TAP3R: Temporal Annealing of Pacing for Recurrent 3D Reconstruction</b>
                                         <br />
                                         <i><a href="https://arxiv.org/abs/2612.12180" target="_blank" rel="noopener">arXiv 2026</a> · In submission</i>
-                                        <div class="paper-authors">Yichuan Deng, Mohan Cao, Xiuyuan Wu, Wenqi Wang, Huayu Wang, <strong>Yuguang Li</strong><sup>†</sup>, Zixuan Liu<sup>†</sup>, Linda Shapiro<sup>†</sup>.</div>
-                                        <small>† Co-advisors</small>
+                                        <div class="paper-authors">Yichuan Deng<sup>*</sup>, Mohan Cao<sup>*</sup>, Xiuyuan Wu<sup>*</sup>, Wenqi Wang, Huayu Wang, <strong>Yuguang Li</strong><sup>*†</sup>, Zixuan Liu<sup>*†</sup>, Linda Shapiro<sup>*†</sup>.</div>
+                                        <small>* Equal contribution · † Joint advising</small>
                                         <br />
                                         <a href="https://arxiv.org/pdf/2612.12180" target="_blank" rel="noopener">[Paper]</a>
                                         <a href="https://sgethan.github.io/research/tap3r/" target="_blank" rel="noopener">[Project]</a>
@@ -180,7 +180,7 @@
                             
                             <div class="paper-authors"><strong>Yuguang Li</strong>, Yichuan Deng, Zixuan Liu, Ivaylo Boyadzhiev, Simon Zou, Linda Shapiro, Alex Colburn.</div>
                             <!-- <a href="https://badgr-diffusion.github.io/" target="_blank" rel="noopener">[Project]</a>   -->
-                            <a href="https://arxiv.org/pdf/2610.14315v1" target="_blank" rel="noopener">[Arxiv]</a> 
+                            <a href="https://arxiv.org/pdf/2610.14315v1" target="_blank" rel="noopener">[arXiv]</a>
                              | <a href="git" target="_blank" rel="noopener">[Code]</a>  
                              <!-- | <a href="xx" target="_blank" rel="noopener">[POSTER]</a>  -->
                             <p class="mt-2 mb-0">We introduce the first feed-forward method to reconstruct multi-room floor plans with complete and partial room shapes from sparse, unposed, wide-baseline panoramas in a single network pass. Our key insight is to make <strong>global graph prediction with unknown size and topology learnable by reformulating it as local prediction</strong> of geometric primitives, cross-view identities, and connectivity through Multi-view Ordered Wall Instance Segmentation (MOIS). The formulation is not specific to panoramas. Our 300M-parameter multi-view multimodal geometric transformer, trained with curriculum learning, substantially outperforms modular approaches in reconstruction accuracy.</p>
@@ -253,8 +253,7 @@
                             are inferred using HorizonNet, and the floorplan is constructed by stitching
                             the most confident layout boundaries. We validate our system qualitatively and
                             quantitatively as well as through ablation studies, showing that it outperforms
-                            state-of-the-art SfM systems in completeness by over 200%, without sacrific-
-                            ing accuracy. Our results point to the significance of our work: poses of 81% of
+                            state-of-the-art SfM systems in completeness by over 200%, without sacrificing accuracy. Our results point to the significance of our work: poses of 81% of
                             panoramas are localized in the first 2 connected components (CCs), and 89% in
                             the first 3 CCs.
                             </span> 
@@ -273,7 +272,9 @@
                             <b>PSMNet: Position-aware Stereo Merging Network for Room Layout Estimation</b>
                             <br />
                             <i><a href="xx" target="_blank" rel="noopener">Conference on Computer Vision and Pattern Recognition (CVPR) 2022</a></i> 
-                            <div class="paper-authors">Haiyan Wang, <strong>Yuguang Li</strong>, Will Hutchcroft, Zhiqiang Wan, Ivaylo Boyadzhiev, Yingli Tian, Sing Bing Kang.</div>
+                            <div class="paper-authors">Haiyan Wang, <strong>Yuguang Li</strong><sup>*</sup>, Will Hutchcroft<sup>*</sup>, Zhiqiang Wan, Ivaylo Boyadzhiev, Yingli Tian, Sing Bing Kang.</div>
+                            <small>* Equal contribution</small>
+                            <br />
                              <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Wang_PSMNet_Position-Aware_Stereo_Merging_Network_for_Room_Layout_Estimation_CVPR_2022_paper.pdf" target="_blank" rel="noopener">[Paper]</a> 
                              <a href="https://github.com/zillow/psmnet-layout" target="_blank" rel="noopener">[Code]</a> 
                             <br />
@@ -316,7 +317,7 @@
                             <span class="collapse" id="zind">
                                 The ground truth construction took over 1,500 hours of annotation work. To
                             the best of our knowledge, ZInD is the largest real dataset with layout annotations. 
-                            A unique property is the room layout data, which follows a real world distribution (cuboid,
+                            A unique property is the room layout data, which follows a real-world distribution (cuboid,
                             more general Manhattan, and non-Manhattan layouts) as opposed to the mostly cuboid or Manhattan layouts in current publicly available datasets. 
                             Also, the scale and annotations provided are valuable for effective research related to
                             room layout and floor plan analysis. To demonstrate ZInD’s benefits, we benchmark on room layout 
@@ -393,11 +394,11 @@
                     <h2 class="section-heading">Earlier and Additional Publications</h2>
                     
                     <div class="row mb-4 other">
-                        <b>Graph-Covis: GNN-based multi-view panorama global pose estimation.</b> Proceedings of the IEEE/CVF conference on computer vision and pattern recognition. 2023.
+                        <b>Graph-CoVis: GNN-based multi-view panorama global pose estimation.</b> Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2023.
                     </div>
 
                     <div class="row mb-4 other">
-                        <b>U2rle: Uncertainty-guided 2-stage room layout estimation.</b> Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition. 2023.
+                        <b>U2RLE: Uncertainty-guided 2-stage room layout estimation.</b> Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2023.
                     </div>
                     
 
@@ -410,7 +411,7 @@
                     </div>
 
 <div class="row mb-4 other">
-                        <b>Simulated Impact of Sensor Field of View and Distance on Field Measurements of Bidirectional Reflectance Factors for Row Crops</b> Remote Sensing of Environment, 2015.   
+                        <b>Simulated Impact of Sensor Field of View and Distance on Field Measurements of Bidirectional Reflectance Factors for Row Crops.</b> Remote Sensing of Environment, 2015.
                     </div>
                     <!-- <div class="row mb-4 other">
                         <b>Efficient and accurate mitosis detection - A lightweight RCNN approach.</b> International Conference on Pattern Recognition Applications and Methods. 2018.
